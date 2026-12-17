@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mkumme.github.io/mkumme-website/sitemap.xml
